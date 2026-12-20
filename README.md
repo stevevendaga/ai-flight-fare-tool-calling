@@ -1,4 +1,4 @@
-# Airline fare lookup with function calling
+# AI flight assistant with function calling
 
 A Gradio assistant hands price questions to a Python function and feeds the result back to the model.
 
